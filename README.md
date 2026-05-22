@@ -10,7 +10,7 @@ Los mensajes pueden enviarse por TCP o UDP.
 - JSON para el formato de mensajes (librería `org.json`)
 - Swing para la interfaz gráfica
 
-##  Estructura del proyecto
+## 📁 Estructura del proyecto
 ChatProjecto/
 ├── Servidor/
 │ └── ChatServer.java
@@ -18,3 +18,5 @@ ChatProjecto/
 │ └── ChatClient.java
 └── lib/
   └── json-20230227.jar
+
+
